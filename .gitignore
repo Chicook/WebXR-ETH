@@ -9,3 +9,5 @@ UnityCrashHandler*
 UnityPlayer.dll
 UnityPlayground*
 MonoBleedingEdge/
+config.bat
+node_modules
